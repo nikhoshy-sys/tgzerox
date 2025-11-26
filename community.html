@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZeroX | Комьюнити</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { background-color: #050505; color: #ffffff; font-family: 'Inter', sans-serif; }
+        #backBtn { opacity: 0; transform: translateY(20px); transition: all 0.4s ease; }
+        #backBtn.visible { opacity: 1; transform: translateY(0); pointer-events: auto; }
+        #mobileMenu { transition: opacity 0.3s ease, visibility 0.3s ease; }
+        .community-feature { transition: transform 0.3s ease, background-color 0.3s ease; }
+        .community-feature:hover { transform: translateY(-5px); background-color: #171717; }
+    </style>
+</head>
+<body class="antialiased">
+    
+    <a href="index.html" id="backBtn" class="fixed bottom-8 right-8 z-40 bg-white text-black px-6 py-3 rounded-full font-bold shadow-lg hover:bg-neutral-200 pointer-events-none transition-all">← Назад</a>
+
+    <nav class="fixed w-full z-50 top-0 bg-black/90 backdrop-blur-md border-b border-neutral-900">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="index.html" class="text-xl font-bold tracking-tighter uppercase relative z-[60]">Zero<span class="text-neutral-500">X</span></a>
+            
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-neutral-400 items-center">
+                <a href="philosophy.html" class="hover:text-white transition-colors">Философия</a>
+                <a href="education.html" class="hover:text-white transition-colors">Обучение</a>
+                <a href="stats.html" class="hover:text-white transition-colors">Статистика</a>
+                <a href="macro_news.html" class="hover:text-white transition-colors">Макро Аналитика</a> 
+                <a href="socials.html" class="hover:text-white transition-colors">Соцсети</a>
+                <a href="community.html" class="text-white border border-white px-4 py-2 rounded hover:bg-white hover:text-black transition-all">Комьюнити</a>
+            </div>
+
+            <button id="mobileMenuBtn" class="md:hidden text-white z-[60] focus:outline-none">
+                <i class="fas fa-bars text-2xl transition-transform duration-300"></i>
+            </button>
+        </div>
+
+        <div id="mobileMenu" class="fixed inset-0 bg-black z-50 flex flex-col items-center justify-center space-y-8 opacity-0 invisible pointer-events-none">
+            <a href="index.html" class="text-2xl font-bold text-neutral-400 hover:text-white">Главная</a>
+            <a href="philosophy.html" class="text-2xl font-bold text-neutral-400 hover:text-white">Философия</a>
+            <a href="education.html" class="text-2xl font-bold text-neutral-400 hover:text-white">Обучение</a>
+            <a href="stats.html" class="text-2xl font-bold text-neutral-400 hover:text-white">Статистика</a>
+            <a href="macro_news.html" class="text-2xl font-bold text-neutral-400 hover:text-white">Макро Аналитика</a>
+            <a href="socials.html" class="text-2xl font-bold text-neutral-400 hover:text-white">Соцсети</a>
+            <a href="community.html" class="text-2xl font-bold border border-white px-6 py-2 rounded text-white hover:bg-white hover:text-black">Комьюнити</a>
+        </div>
+    </nav>
+    
+    <section class="relative z-10 py-32 md:py-48 px-6 max-w-7xl mx-auto">
+        <p class="text-xs text-neutral-500 uppercase tracking-widest mb-2 font-bold">Protocol Access</p>
+        <h1 class="text-4xl md:text-6xl font-black tracking-tighter mb-4">Комьюнити ZeroX</h1>
+        <p class="text-neutral-400 text-lg max-w-3xl">Получите прямой доступ к системе и общайтесь с единомышленниками, которые ценят логику выше эмоций.</p>
+    </section>
+
+    <section class="relative z-10 pb-16 px-6 max-w-7xl mx-auto">
+        <h2 class="text-2xl font-bold mb-6 border-b border-neutral-900 pb-3">Что вы получите?</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <div class="community-feature p-6 bg-neutral-900 border border-neutral-800 rounded-lg">
+                <div class="w-12 h-12 bg-white text-black rounded-lg flex items-center justify-center mb-4 text-xl"><i class="fas fa-robot"></i></div>
+                <h3 class="text-xl font-bold mb-2">Автоматические Сигналы</h3>
+                <p class="text-neutral-400 text-sm">Получайте уведомления в Telegram о входе и выходе системы ZeroX в реальном времени.</p>
+            </div>
+
+            <div class="community-feature p-6 bg-neutral-900 border border-neutral-800 rounded-lg">
+                <div class="w-12 h-12 bg-white text-black rounded-lg flex items-center justify-center mb-4 text-xl"><i class="fas fa-chart-area"></i></div>
+                <h3 class="text-xl font-bold mb-2">Обновления Аналитики</h3>
+                <p class="text-neutral-400 text-sm">Ежедневные макроэкономические сводки и анализ рынка от ZeroX AI.</p>
+            </div>
+
+            <div class="community-feature p-6 bg-neutral-900 border border-neutral-800 rounded-lg">
+                <div class="w-12 h-12 bg-white text-black rounded-lg flex items-center justify-center mb-4 text-xl"><i class="fas fa-users"></i></div>
+                <h3 class="text-xl font-bold mb-2">Закрытый Чат Трейдеров</h3>
+                <p class="text-neutral-400 text-sm">Общайтесь с профессионалами и учитесь на их опыте в закрытом Discord или Telegram чате.</p>
+            </div>
+
+            <div class="community-feature p-6 bg-neutral-900 border border-neutral-800 rounded-lg">
+                <div class="w-12 h-12 bg-white text-black rounded-lg flex items-center justify-center mb-4 text-xl"><i class="fas fa-lock"></i></div>
+                <h3 class="text-xl font-bold mb-2">Приватный Обучающий Контент</h3>
+                <p class="text-neutral-400 text-sm">Доступ к продвинутым модулям Academy, которые не публикуются в открытом доступе.</p>
+            </div>
+            
+            <div class="community-feature p-6 bg-neutral-900 border border-neutral-800 rounded-lg">
+                <div class="w-12 h-12 bg-white text-black rounded-lg flex items-center justify-center mb-4 text-xl"><i class="fas fa-fire"></i></div>
+                <h3 class="text-xl font-bold mb-2">Live-Стрим Сессии</h3>
+                <p class="text-neutral-400 text-sm">Еженедельные стримы с разработчиками для разбора рынка и ответов на вопросы.</p>
+            </div>
+            
+            <div class="community-feature p-6 bg-neutral-900 border border-neutral-800 rounded-lg">
+                <div class="w-12 h-12 bg-white text-black rounded-lg flex items-center justify-center mb-4 text-xl"><i class="fas fa-rocket"></i></div>
+                <h3 class="text-xl font-bold mb-2">Ранний Доступ</h3>
+                <p class="text-neutral-400 text-sm">Первыми тестируйте новые версии протокола и вспомогательные инструменты.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="relative z-10 pb-24 px-6 max-w-7xl mx-auto text-center">
+        <h2 class="text-3xl font-bold mb-6">Получите Доступ к Протоколу ZeroX</h2>
+        <div class="max-w-md mx-auto p-8 bg-neutral-900 border-2 border-white rounded-xl shadow-2xl">
+            <p class="text-4xl font-black mb-3">50 USD<span class="text-base font-normal text-neutral-500"> / месяц</span></p>
+            <p class="text-neutral-400 mb-6">Полный доступ ко всем инструментам и сообществу.</p>
+            <a href="#" class="w-full bg-white text-black text-lg px-8 py-3 rounded-full font-bold shadow-xl hover:bg-neutral-200 transition-colors inline-block">
+                Оформить Подписку
+            </a>
+            <p class="text-xs text-neutral-600 mt-4">Оплата через [Payment System]. Отмена в любой момент.</p>
+        </div>
+    </section>
+    
+    <footer class="py-16 border-t border-neutral-900 bg-black text-center md:text-left">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div><span class="font-bold text-xl tracking-tighter">ZERO<span class="text-neutral-500">X</span></span><p class="text-[10px] text-neutral-600 mt-2">© 2024 ZeroX Trading. All rights reserved.</p></div>
+            <div class="flex flex-wrap justify-center gap-6">
+                <a href="socials.html" class="text-neutral-500 hover:text-white transition-colors text-xl"><i class="fab fa-telegram"></i></a>
+                <a href="socials.html" class="text-neutral-500 hover:text-white transition-colors text-xl"><i class="fab fa-youtube"></i></a>
+                <a href="socials.html" class="text-neutral-500 hover:text-white transition-colors text-xl"><i class="fab fa-discord"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="zx-support-widget" class="fixed z-[100] bottom-6 left-6 font-sans">
+        <button onclick="toggleSupport()" class="w-14 h-14 bg-white text-black rounded-full shadow-lg flex items-center justify-center hover:scale-110 transition-transform duration-300 group relative"><svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" /></svg><span class="absolute top-0 right-0 w-4 h-4 bg-green-500 border-2 border-black rounded-full animate-pulse"></span></button>
+        <div id="zx-support-modal" class="hidden absolute bottom-20 left-0 w-[320px] md:w-[350px] bg-black/90 backdrop-blur-xl border border-neutral-800 rounded-2xl shadow-2xl overflow-hidden transition-all duration-300 opacity-0 scale-95 translate-y-4">
+            <div class="bg-neutral-900/50 p-4 border-b border-neutral-800 flex justify-between items-center"><h3 class="text-white font-bold text-lg">Support</h3><button onclick="toggleSupport()" class="text-neutral-500 hover:text-white">✕</button></div>
+            <form id="google-form" action="https://docs.google.com/forms/d/e/1FAIpQLSctlpV3Q-XJt7QsLiKS2rxtLSQtrpyvh5M68zNr2GKj_6IYpw/formResponse" method="POST" target="hidden_iframe" class="p-6 space-y-4" onsubmit="handleFormSubmit()">
+                <input type="text" name="entry.1601354799" required placeholder="ФИО" class="w-full bg-neutral-900 border border-neutral-700 rounded p-2 text-sm text-white outline-none focus:border-white">
+                <input type="email" name="entry.680574012" required placeholder="Email" class="w-full bg-neutral-900 border border-neutral-700 rounded p-2 text-sm text-white outline-none focus:border-white">
+                <input type="text" name="entry.2032885675" required placeholder="Telegram (@user)" class="w-full bg-neutral-900 border border-neutral-700 rounded p-2 text-sm text-white outline-none focus:border-white">
+                <textarea name="entry.732009213" required rows="3" placeholder="Сообщение..." class="w-full bg-neutral-900 border border-neutral-700 rounded p-2 text-sm text-white outline-none focus:border-white resize-none"></textarea>
+                <button type="submit" class="w-full bg-white text-black font-bold py-3 rounded hover:bg-neutral-200 text-sm uppercase">Отправить</button>
+            </form>
+            <div id="success-message" class="hidden absolute inset-0 bg-black flex flex-col items-center justify-center text-center p-6"><div class="text-green-500 text-3xl mb-4">✓</div><h3 class="text-xl font-bold text-white">Отправлено</h3><button onclick="toggleSupport()" class="mt-6 text-xs uppercase border border-neutral-700 px-4 py-2 rounded hover:bg-white hover:text-black">Закрыть</button></div>
+        </div>
+        <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"></iframe>
+    </div>
+    <script>
+        // Scroll Button Logic (unchanged)
+        const btn = document.getElementById('backBtn');
+        window.addEventListener('scroll', () => { 
+            if (window.scrollY > 200) btn.classList.add('visible'); 
+            else btn.classList.remove('visible'); 
+        });
+
+        // Mobile Menu Logic (UPDATED)
+        const menuBtn = document.getElementById('mobileMenuBtn'); 
+        const mobileMenu = document.getElementById('mobileMenu'); 
+        const icon = menuBtn.querySelector('i'); 
+        let isMenuOpen = false;
+
+        menuBtn.addEventListener('click', () => { 
+            isMenuOpen = !isMenuOpen; 
+            if (isMenuOpen) { 
+                mobileMenu.classList.remove('opacity-0', 'invisible', 'pointer-events-none'); 
+                icon.classList.remove('fa-bars'); 
+                icon.classList.add('fa-times'); 
+                document.body.style.overflow = 'hidden'; 
+            } else { 
+                mobileMenu.classList.add('opacity-0', 'invisible', 'pointer-events-none'); 
+                icon.classList.remove('fa-times'); 
+                icon.classList.add('fa-bars'); 
+                document.body.style.overflow = 'auto'; 
+            } 
+        });
+
+        // Support Widget Logic (unchanged)
+        const modal = document.getElementById('zx-support-modal'); 
+        const sMsg = document.getElementById('success-message'); 
+        let isSupOpen = false;
+
+        window.toggleSupport = function() { 
+            isSupOpen = !isSupOpen; 
+            if(isSupOpen) { 
+                modal.classList.remove('hidden'); 
+                setTimeout(() => modal.classList.remove('opacity-0', 'scale-95', 'translate-y-4'), 10); 
+            } else { 
+                modal.classList.add('opacity-0', 'scale-95', 'translate-y-4'); 
+                setTimeout(() => { 
+                    modal.classList.add('hidden'); 
+                    sMsg.classList.add('hidden'); 
+                    document.getElementById('google-form').reset(); 
+                }, 300); 
+            } 
+        };
+
+        window.handleFormSubmit = function() { 
+             setTimeout(() => sMsg.classList.remove('hidden'), 500); 
+        };
+        // Инициализация Telegram WebApp
+const tg = window.Telegram.WebApp;
+
+document.addEventListener('DOMContentLoaded', () => {
+    tg.ready(); // Сообщаем, что приложение загрузилось
+    tg.expand(); // Растягиваем на весь экран
+    
+    // Настраиваем цвета под тему пользователя (опционально)
+    // document.body.style.backgroundColor = tg.backgroundColor; 
+});
+// Показываем кнопку "Назад"
+tg.BackButton.show();
+
+// Обработка нажатия
+tg.BackButton.onClick(() => {
+    window.location.href = 'index.html'; // Возврат на главную
+});
+    </script>
+</body>
+</html>

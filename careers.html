@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZeroX | Вакансии</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { background-color: #050505; color: #ffffff; font-family: 'Inter', sans-serif; transition: box-shadow 1s ease; }
+        details > summary { list-style: none; }
+        details > summary::-webkit-details-marker { display: none; }
+        details[open] summary ~ * { animation: sweep .5s ease-in-out; }
+        @keyframes sweep { 0% {opacity: 0; transform: translateY(-10px)} 100% {opacity: 1; transform: translateY(0)} }
+    </style>
+</head>
+<body class="antialiased">
+
+    <a href="index.html" class="fixed top-6 left-6 z-50 text-white mix-blend-difference font-bold hover:opacity-70 transition-opacity">← ZeroX</a>
+
+    <main class="pt-32 pb-24 px-6 max-w-5xl mx-auto">
+        <div class="mb-20">
+            <p class="text-neutral-500 uppercase tracking-widest text-xs mb-4">Join the Algo</p>
+            <h1 class="text-4xl md:text-6xl font-black tracking-tight mb-6">СТРОЙ СИСТЕМУ<br>ВМЕСТЕ С НАМИ.</h1>
+            <p class="text-neutral-400 max-w-xl text-lg">Мы не ищем сотрудников. Мы ищем единомышленников, одержимых рынками и кодом.</p>
+        </div>
+
+        <div class="space-y-4">
+            <div class="group border border-neutral-800 rounded-lg bg-neutral-900/30 hover:border-white transition-all duration-300">
+                <details class="group">
+                    <summary class="flex justify-between items-center cursor-pointer p-6">
+                        <div><h3 class="text-xl font-bold text-white group-hover:text-green-400 transition-colors">Quant Researcher</h3><div class="flex gap-3 mt-2 text-xs text-neutral-500 uppercase font-mono"><span>Remote</span> <span>•</span> <span>Python / C++</span> <span>•</span> <span>Full-time</span></div></div>
+                        <span class="text-2xl transition-transform group-open:rotate-45">+</span>
+                    </summary>
+                    <div class="px-6 pb-6 text-neutral-400 text-sm leading-relaxed border-t border-neutral-800/50 mt-2 pt-4"><p class="mb-4">Задача: поиск рыночных неэффективностей и создание торговых стратегий для HFT-экзекьюшена.</p><ul class="list-disc list-inside space-y-1 mb-6 text-neutral-300"><li>Опыт работы с Pandas/NumPy от 3 лет.</li><li>Понимание микроструктуры крипторынков.</li><li>Отсутствие эмоциональной привязки к результату.</li></ul><a href="mailto:hr@zerox.trade?subject=Quant Researcher" class="inline-block bg-white text-black px-6 py-2 rounded font-bold text-xs uppercase hover:bg-neutral-200 transition-colors">Откликнуться</a></div>
+                </details>
+            </div>
+            <div class="group border border-neutral-800 rounded-lg bg-neutral-900/30 hover:border-white transition-all duration-300">
+                <details class="group">
+                    <summary class="flex justify-between items-center cursor-pointer p-6">
+                        <div><h3 class="text-xl font-bold text-white group-hover:text-blue-400 transition-colors">Frontend Developer</h3><div class="flex gap-3 mt-2 text-xs text-neutral-500 uppercase font-mono"><span>Remote</span> <span>•</span> <span>Vue / React</span> <span>•</span> <span>Project</span></div></div>
+                        <span class="text-2xl transition-transform group-open:rotate-45">+</span>
+                    </summary>
+                    <div class="px-6 pb-6 text-neutral-400 text-sm leading-relaxed border-t border-neutral-800/50 mt-2 pt-4"><p class="mb-4">Необходимо разрабатывать дашборды для визуализации ончейн-метрик в реальном времени.</p><a href="mailto:hr@zerox.trade?subject=Frontend Dev" class="inline-block bg-white text-black px-6 py-2 rounded font-bold text-xs uppercase hover:bg-neutral-200 transition-colors">Откликнуться</a></div>
+                </details>
+            </div>
+            <div class="group border border-neutral-800 rounded-lg bg-neutral-900/30 hover:border-white transition-all duration-300">
+                <details class="group">
+                    <summary class="flex justify-between items-center cursor-pointer p-6">
+                        <div><h3 class="text-xl font-bold text-white group-hover:text-purple-400 transition-colors">Community Lead</h3><div class="flex gap-3 mt-2 text-xs text-neutral-500 uppercase font-mono"><span>Discord</span> <span>•</span> <span>Management</span> <span>•</span> <span>Part-time</span></div></div>
+                        <span class="text-2xl transition-transform group-open:rotate-45">+</span>
+                    </summary>
+                    <div class="px-6 pb-6 text-neutral-400 text-sm leading-relaxed border-t border-neutral-800/50 mt-2 pt-4"><p class="mb-4">Управление закрытым клубом трейдеров. Организация AMA-сессий, модерация, поддержка атмосферы.</p><a href="mailto:hr@zerox.trade?subject=Community Lead" class="inline-block bg-white text-black px-6 py-2 rounded font-bold text-xs uppercase hover:bg-neutral-200 transition-colors">Откликнуться</a></div>
+                </details>
+            </div>
+        </div>
+        <div class="mt-16 p-8 border border-dashed border-neutral-800 rounded-xl text-center"><p class="text-neutral-500 mb-2">Не нашли подходящей роли?</p><a href="mailto:hr@zerox.trade" class="text-white border-b border-white hover:text-neutral-300 transition-colors">Отправьте открытое письмо</a></div>
+    </main>
+
+    <div id="cli-overlay" class="fixed inset-0 bg-black/95 z-[100] hidden font-mono p-6 md:p-12 text-green-500 overflow-hidden flex flex-col">
+        <div id="cli-output" class="flex-1 overflow-y-auto mb-4 text-sm md:text-base space-y-1"><div>ZeroX Terminal [Version 1.0.4]</div><div>(c) 2024 ZeroX Corp. All rights reserved.</div><br><div>Type 'help' to see available commands.</div><br></div>
+        <div class="flex items-center text-lg"><span class="mr-2">user@zerox:~$</span><input type="text" id="cli-input" class="bg-transparent border-none outline-none text-green-500 w-full font-bold focus:ring-0" autocomplete="off"></div>
+    </div>
+
+    <script>
+        const originalTitle = document.title;
+        document.addEventListener('visibilitychange', () => { document.title = document.hidden ? "⚠ Connection Lost..." : originalTitle; });
+        fetch('https://api.alternative.me/fng/').then(r => r.json()).then(d => {
+            const val = d.data[0].value;
+            const color = val > 50 ? 'rgba(34, 197, 94, 0.05)' : 'rgba(239, 68, 68, 0.05)';
+            document.body.style.boxShadow = `inset 0 0 100px ${color}`;
+        }).catch(() => {});
+        const cli = document.getElementById('cli-overlay'), cliIn = document.getElementById('cli-input'), cliOut = document.getElementById('cli-output');
+        document.addEventListener('keydown', (e) => { if (e.key === '/' && cli.classList.contains('hidden')) { e.preventDefault(); cli.classList.remove('hidden'); cliIn.focus(); } else if (e.key === 'Escape') { cli.classList.add('hidden'); } });
+        cliIn.addEventListener('keydown', (e) => { if (e.key === 'Enter') { const cmd = cliIn.value.trim().toLowerCase(); printLine(`user@zerox:~$ ${cmd}`); cliIn.value = ''; if(cmd === 'help') printLine('Commands: help, price, signal, clear, exit'); else if(cmd === 'price') printLine('BTC/USD: $94,230 (Calculating...)'); else if(cmd === 'signal') printLine(Math.random()>0.5 ? 'SIGNAL: LONG BTC (High Risk)' : 'SIGNAL: WAIT. Market unclear.'); else if(cmd === 'clear') cliOut.innerHTML = ''; else if(cmd === 'exit') cli.classList.add('hidden'); else printLine(`Error: ${cmd}`); } });
+        function printLine(text) { const d = document.createElement('div'); d.textContent = text; cliOut.appendChild(d); cliOut.scrollTop = cliOut.scrollHeight; }
+        if(window.innerWidth < 768) { document.querySelectorAll('input, textarea').forEach(el => { el.classList.remove('text-sm'); el.classList.add('text-base'); }); }
+        // Инициализация Telegram WebApp
+const tg = window.Telegram.WebApp;
+
+document.addEventListener('DOMContentLoaded', () => {
+    tg.ready(); // Сообщаем, что приложение загрузилось
+    tg.expand(); // Растягиваем на весь экран
+    
+    // Настраиваем цвета под тему пользователя (опционально)
+    // document.body.style.backgroundColor = tg.backgroundColor; 
+});
+// Показываем кнопку "Назад"
+tg.BackButton.show();
+
+// Обработка нажатия
+tg.BackButton.onClick(() => {
+    window.location.href = 'index.html'; // Возврат на главную
+});
+    </script>
+</body>
+</html>
